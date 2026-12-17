@@ -1,0 +1,373 @@
+// !$*UTF8*$!
+{
+	"archiveVersion" = "1";
+	"classes" = {
+	};
+	"objectVersion" = "56";
+	"objects" = {
+		"A02592770359C9631C6D8703" = {
+			"isa" = "PBXFileReference";
+			"explicitFileType" = "wrapper.application";
+			"includeInIndex" = "0";
+			"path" = "ClaudePhone.app";
+			"sourceTree" = "BUILT_PRODUCTS_DIR";
+		};
+		"700D7CF8605D7B709B80C209" = {
+			"isa" = "PBXFileReference";
+			"explicitFileType" = "wrapper.application";
+			"includeInIndex" = "0";
+			"path" = "ClaudeWatch.app";
+			"sourceTree" = "BUILT_PRODUCTS_DIR";
+		};
+		"35F517B89E9098A435DDA173" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "ClaudeClient.swift";
+			"sourceTree" = "<group>";
+		};
+		"5B5BC3D1D8479AF4C9C25B2C" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "KeyStore.swift";
+			"sourceTree" = "<group>";
+		};
+		"589310A7481D5D83EFEA206A" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "PhoneApp.swift";
+			"sourceTree" = "<group>";
+		};
+		"97257E019FDFC393359BEB44" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "PhoneBridge.swift";
+			"sourceTree" = "<group>";
+		};
+		"1700C62D416A2CE2A495D883" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "SpeechService.swift";
+			"sourceTree" = "<group>";
+		};
+		"1754817C0CEDEF2EBE4F778D" = {
+			"isa" = "PBXGroup";
+			"children" = ("35F517B89E9098A435DDA173", "5B5BC3D1D8479AF4C9C25B2C", "589310A7481D5D83EFEA206A", "97257E019FDFC393359BEB44", "1700C62D416A2CE2A495D883");
+			"path" = "Phone";
+			"sourceTree" = "<group>";
+		};
+		"B91106FAAA569E1DBF1B6BD2" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "WatchApp.swift";
+			"sourceTree" = "<group>";
+		};
+		"F1C10F806747CA1C9BCD154E" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "WatchModel.swift";
+			"sourceTree" = "<group>";
+		};
+		"38A66A6DFBB71EBEA0730890" = {
+			"isa" = "PBXGroup";
+			"children" = ("B91106FAAA569E1DBF1B6BD2", "F1C10F806747CA1C9BCD154E");
+			"path" = "Watch";
+			"sourceTree" = "<group>";
+		};
+		"35ED5A4D5309295A9251EC2B" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "sourcecode.swift";
+			"path" = "Wire.swift";
+			"sourceTree" = "<group>";
+		};
+		"FA680DCB25F4FC996D320B6F" = {
+			"isa" = "PBXGroup";
+			"children" = ("35ED5A4D5309295A9251EC2B");
+			"path" = "Shared";
+			"sourceTree" = "<group>";
+		};
+		"0A3E27B8CA818264D75C8D81" = {
+			"isa" = "PBXGroup";
+			"children" = ("A02592770359C9631C6D8703", "700D7CF8605D7B709B80C209");
+			"name" = "Products";
+			"sourceTree" = "<group>";
+		};
+		"0D6E4079E36703EBD37C0072" = {
+			"isa" = "PBXGroup";
+			"children" = ("1754817C0CEDEF2EBE4F778D", "38A66A6DFBB71EBEA0730890", "FA680DCB25F4FC996D320B6F", "0A3E27B8CA818264D75C8D81");
+			"sourceTree" = "<group>";
+		};
+		"1BE75F9E63B0B75C122840EE" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "35F517B89E9098A435DDA173";
+		};
+		"3633DD39CA8F44D6BDA476E4" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "5B5BC3D1D8479AF4C9C25B2C";
+		};
+		"53A3C803EFBD3DFCFD5A62B6" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "589310A7481D5D83EFEA206A";
+		};
+		"6B3C7E86958042789FAFB9D9" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "97257E019FDFC393359BEB44";
+		};
+		"470270DFA92ABCC8B7DE39F2" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "1700C62D416A2CE2A495D883";
+		};
+		"26A39C1D98E85D97A167C3D8" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "35ED5A4D5309295A9251EC2B";
+		};
+		"6DF26366A61DD205BE06418B" = {
+			"isa" = "PBXSourcesBuildPhase";
+			"buildActionMask" = "2147483647";
+			"files" = ("1BE75F9E63B0B75C122840EE", "3633DD39CA8F44D6BDA476E4", "53A3C803EFBD3DFCFD5A62B6", "6B3C7E86958042789FAFB9D9", "470270DFA92ABCC8B7DE39F2", "26A39C1D98E85D97A167C3D8");
+			"runOnlyForDeploymentPostprocessing" = "0";
+		};
+		"95823667547B4E096BFF403C" = {
+			"isa" = "PBXResourcesBuildPhase";
+			"buildActionMask" = "2147483647";
+			"files" = ();
+			"runOnlyForDeploymentPostprocessing" = "0";
+		};
+		"FA18FA1C73E2DCE50866719D" = {
+			"isa" = "PBXFrameworksBuildPhase";
+			"buildActionMask" = "2147483647";
+			"files" = ();
+			"runOnlyForDeploymentPostprocessing" = "0";
+		};
+		"CBC51237EFD13DD9204DA95C" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "700D7CF8605D7B709B80C209";
+			"settings" = {
+				"ATTRIBUTES" = ("RemoveHeadersOnCopy");
+			};
+		};
+		"1A26739A0F9559E250038211" = {
+			"isa" = "PBXCopyFilesBuildPhase";
+			"buildActionMask" = "2147483647";
+			"dstPath" = "$(CONTENTS_FOLDER_PATH)/Watch";
+			"dstSubfolderSpec" = "16";
+			"files" = ("CBC51237EFD13DD9204DA95C");
+			"name" = "Embed Watch Content";
+			"runOnlyForDeploymentPostprocessing" = "0";
+		};
+		"6DA3A5F43DBBB6CB2B7F6881" = {
+			"isa" = "PBXContainerItemProxy";
+			"containerPortal" = "244210E48437B6556980A702";
+			"proxyType" = "1";
+			"remoteGlobalIDString" = "C45B8673ADD10026446DA68B";
+			"remoteInfo" = "ClaudeWatch";
+		};
+		"6227DD9B700291BC004EA5F0" = {
+			"isa" = "PBXTargetDependency";
+			"target" = "C45B8673ADD10026446DA68B";
+			"targetProxy" = "6DA3A5F43DBBB6CB2B7F6881";
+		};
+		"38E41324517882A920B9D507" = {
+			"isa" = "XCBuildConfiguration";
+			"buildSettings" = {
+				"SWIFT_VERSION" = "5.0";
+				"CODE_SIGN_STYLE" = "Automatic";
+				"GENERATE_INFOPLIST_FILE" = "YES";
+				"CURRENT_PROJECT_VERSION" = "1";
+				"MARKETING_VERSION" = "0.1.0";
+				"ENABLE_USER_SCRIPT_SANDBOXING" = "YES";
+				"PRODUCT_BUNDLE_IDENTIFIER" = "personal.claudewatch.phone";
+				"SDKROOT" = "iphoneos";
+				"SUPPORTED_PLATFORMS" = "iphoneos iphonesimulator";
+				"IPHONEOS_DEPLOYMENT_TARGET" = "17.0";
+				"TARGETED_DEVICE_FAMILY" = "1";
+				"INFOPLIST_KEY_CFBundleDisplayName" = "Claude Watch";
+				"INFOPLIST_KEY_NSSpeechRecognitionUsageDescription" = "Распознавание записанного на часах вопроса.";
+				"INFOPLIST_KEY_UILaunchScreen_Generation" = "YES";
+				"PRODUCT_NAME" = "$(TARGET_NAME)";
+				"SWIFT_OPTIMIZATION_LEVEL" = "-Onone";
+				"SWIFT_ACTIVE_COMPILATION_CONDITIONS" = "DEBUG";
+			};
+			"name" = "Debug";
+		};
+		"CB17266493B5E809448AD235" = {
+			"isa" = "XCBuildConfiguration";
+			"buildSettings" = {
+				"SWIFT_VERSION" = "5.0";
+				"CODE_SIGN_STYLE" = "Automatic";
+				"GENERATE_INFOPLIST_FILE" = "YES";
+				"CURRENT_PROJECT_VERSION" = "1";
+				"MARKETING_VERSION" = "0.1.0";
+				"ENABLE_USER_SCRIPT_SANDBOXING" = "YES";
+				"PRODUCT_BUNDLE_IDENTIFIER" = "personal.claudewatch.phone";
+				"SDKROOT" = "iphoneos";
+				"SUPPORTED_PLATFORMS" = "iphoneos iphonesimulator";
+				"IPHONEOS_DEPLOYMENT_TARGET" = "17.0";
+				"TARGETED_DEVICE_FAMILY" = "1";
+				"INFOPLIST_KEY_CFBundleDisplayName" = "Claude Watch";
+				"INFOPLIST_KEY_NSSpeechRecognitionUsageDescription" = "Распознавание записанного на часах вопроса.";
+				"INFOPLIST_KEY_UILaunchScreen_Generation" = "YES";
+				"PRODUCT_NAME" = "$(TARGET_NAME)";
+				"SWIFT_OPTIMIZATION_LEVEL" = "-O";
+			};
+			"name" = "Release";
+		};
+		"8E33B31AD5152E7B14D183EE" = {
+			"isa" = "XCConfigurationList";
+			"buildConfigurations" = ("38E41324517882A920B9D507", "CB17266493B5E809448AD235");
+			"defaultConfigurationIsVisible" = "0";
+			"defaultConfigurationName" = "Release";
+		};
+		"E827EE6FFC2A38A67D3EB3A4" = {
+			"isa" = "PBXNativeTarget";
+			"buildConfigurationList" = "8E33B31AD5152E7B14D183EE";
+			"buildPhases" = ("6DF26366A61DD205BE06418B", "FA18FA1C73E2DCE50866719D", "95823667547B4E096BFF403C", "1A26739A0F9559E250038211");
+			"buildRules" = ();
+			"dependencies" = ("6227DD9B700291BC004EA5F0");
+			"name" = "ClaudePhone";
+			"productName" = "ClaudePhone";
+			"productReference" = "A02592770359C9631C6D8703";
+			"productType" = "com.apple.product-type.application";
+		};
+		"00CDD2548E40B4C0F53CF296" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "B91106FAAA569E1DBF1B6BD2";
+		};
+		"7A4B318570EFF38B668FFFB4" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "F1C10F806747CA1C9BCD154E";
+		};
+		"7843D1BEA6B3AA79BB6EFF8C" = {
+			"isa" = "PBXBuildFile";
+			"fileRef" = "35ED5A4D5309295A9251EC2B";
+		};
+		"C0478D9722EBB51A978DFF8A" = {
+			"isa" = "PBXSourcesBuildPhase";
+			"buildActionMask" = "2147483647";
+			"files" = ("00CDD2548E40B4C0F53CF296", "7A4B318570EFF38B668FFFB4", "7843D1BEA6B3AA79BB6EFF8C");
+			"runOnlyForDeploymentPostprocessing" = "0";
+		};
+		"BEF081C8BD59D00A9384BD45" = {
+			"isa" = "PBXResourcesBuildPhase";
+			"buildActionMask" = "2147483647";
+			"files" = ();
+			"runOnlyForDeploymentPostprocessing" = "0";
+		};
+		"518C18DD9ECE7C7570179A11" = {
+			"isa" = "PBXFrameworksBuildPhase";
+			"buildActionMask" = "2147483647";
+			"files" = ();
+			"runOnlyForDeploymentPostprocessing" = "0";
+		};
+		"4B6B76935FC7854508554452" = {
+			"isa" = "XCBuildConfiguration";
+			"buildSettings" = {
+				"SWIFT_VERSION" = "5.0";
+				"CODE_SIGN_STYLE" = "Automatic";
+				"GENERATE_INFOPLIST_FILE" = "YES";
+				"CURRENT_PROJECT_VERSION" = "1";
+				"MARKETING_VERSION" = "0.1.0";
+				"ENABLE_USER_SCRIPT_SANDBOXING" = "YES";
+				"PRODUCT_BUNDLE_IDENTIFIER" = "personal.claudewatch.phone.watchkitapp";
+				"SDKROOT" = "watchos";
+				"SUPPORTED_PLATFORMS" = "watchos watchsimulator";
+				"WATCHOS_DEPLOYMENT_TARGET" = "10.0";
+				"TARGETED_DEVICE_FAMILY" = "4";
+				"SKIP_INSTALL" = "YES";
+				"INFOPLIST_KEY_CFBundleDisplayName" = "Claude";
+				"INFOPLIST_KEY_WKApplication" = "YES";
+				"INFOPLIST_KEY_WKCompanionAppBundleIdentifier" = "personal.claudewatch.phone";
+				"INFOPLIST_KEY_WKWatchOnly" = "NO";
+				"INFOPLIST_KEY_NSMicrophoneUsageDescription" = "Запись вопроса для Claude.";
+				"PRODUCT_NAME" = "$(TARGET_NAME)";
+				"SWIFT_OPTIMIZATION_LEVEL" = "-Onone";
+				"SWIFT_ACTIVE_COMPILATION_CONDITIONS" = "DEBUG";
+			};
+			"name" = "Debug";
+		};
+		"729E84A6A5993F36956789B7" = {
+			"isa" = "XCBuildConfiguration";
+			"buildSettings" = {
+				"SWIFT_VERSION" = "5.0";
+				"CODE_SIGN_STYLE" = "Automatic";
+				"GENERATE_INFOPLIST_FILE" = "YES";
+				"CURRENT_PROJECT_VERSION" = "1";
+				"MARKETING_VERSION" = "0.1.0";
+				"ENABLE_USER_SCRIPT_SANDBOXING" = "YES";
+				"PRODUCT_BUNDLE_IDENTIFIER" = "personal.claudewatch.phone.watchkitapp";
+				"SDKROOT" = "watchos";
+				"SUPPORTED_PLATFORMS" = "watchos watchsimulator";
+				"WATCHOS_DEPLOYMENT_TARGET" = "10.0";
+				"TARGETED_DEVICE_FAMILY" = "4";
+				"SKIP_INSTALL" = "YES";
+				"INFOPLIST_KEY_CFBundleDisplayName" = "Claude";
+				"INFOPLIST_KEY_WKApplication" = "YES";
+				"INFOPLIST_KEY_WKCompanionAppBundleIdentifier" = "personal.claudewatch.phone";
+				"INFOPLIST_KEY_WKWatchOnly" = "NO";
+				"INFOPLIST_KEY_NSMicrophoneUsageDescription" = "Запись вопроса для Claude.";
+				"PRODUCT_NAME" = "$(TARGET_NAME)";
+				"SWIFT_OPTIMIZATION_LEVEL" = "-O";
+			};
+			"name" = "Release";
+		};
+		"968C391CFAA5C7B56257A066" = {
+			"isa" = "XCConfigurationList";
+			"buildConfigurations" = ("4B6B76935FC7854508554452", "729E84A6A5993F36956789B7");
+			"defaultConfigurationIsVisible" = "0";
+			"defaultConfigurationName" = "Release";
+		};
+		"C45B8673ADD10026446DA68B" = {
+			"isa" = "PBXNativeTarget";
+			"buildConfigurationList" = "968C391CFAA5C7B56257A066";
+			"buildPhases" = ("C0478D9722EBB51A978DFF8A", "518C18DD9ECE7C7570179A11", "BEF081C8BD59D00A9384BD45");
+			"buildRules" = ();
+			"dependencies" = ();
+			"name" = "ClaudeWatch";
+			"productName" = "ClaudeWatch";
+			"productReference" = "700D7CF8605D7B709B80C209";
+			"productType" = "com.apple.product-type.application";
+		};
+		"73EBF6644258C120893E685D" = {
+			"isa" = "XCBuildConfiguration";
+			"buildSettings" = {
+				"CLANG_ENABLE_MODULES" = "YES";
+				"SWIFT_STRICT_CONCURRENCY" = "minimal";
+				"SWIFT_OPTIMIZATION_LEVEL" = "-Onone";
+				"SWIFT_ACTIVE_COMPILATION_CONDITIONS" = "DEBUG";
+			};
+			"name" = "Debug";
+		};
+		"0B0C687DF8B6B8DC790B519C" = {
+			"isa" = "XCBuildConfiguration";
+			"buildSettings" = {
+				"CLANG_ENABLE_MODULES" = "YES";
+				"SWIFT_STRICT_CONCURRENCY" = "minimal";
+				"SWIFT_OPTIMIZATION_LEVEL" = "-O";
+			};
+			"name" = "Release";
+		};
+		"76F8DEC3DFE0BDB465198890" = {
+			"isa" = "XCConfigurationList";
+			"buildConfigurations" = ("73EBF6644258C120893E685D", "0B0C687DF8B6B8DC790B519C");
+			"defaultConfigurationIsVisible" = "0";
+			"defaultConfigurationName" = "Release";
+		};
+		"244210E48437B6556980A702" = {
+			"isa" = "PBXProject";
+			"attributes" = {
+				"BuildIndependentTargetsInParallel" = "YES";
+				"LastUpgradeCheck" = "1600";
+			};
+			"buildConfigurationList" = "76F8DEC3DFE0BDB465198890";
+			"compatibilityVersion" = "Xcode 14.0";
+			"developmentRegion" = "ru";
+			"hasScannedForEncodings" = "0";
+			"knownRegions" = ("ru", "en", "Base");
+			"mainGroup" = "0D6E4079E36703EBD37C0072";
+			"productRefGroup" = "0A3E27B8CA818264D75C8D81";
+			"projectDirPath" = "";
+			"projectRoot" = "";
+			"targets" = ("E827EE6FFC2A38A67D3EB3A4", "C45B8673ADD10026446DA68B");
+		};
+	};
+	"rootObject" = "244210E48437B6556980A702";
+}
